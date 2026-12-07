@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300">
+  <rect width="1280" height="300" fill="#0E1116"/>
+  <g stroke="#FFFFFF" stroke-opacity="0.06" fill="none" stroke-width="1.5">
+    <path d="M760 300 C 860 210, 960 250, 1060 170 S 1220 110, 1280 120"/>
+    <path d="M720 300 C 830 190, 940 230, 1040 150 S 1210 85, 1280 95"/>
+    <path d="M680 300 C 800 170, 920 210, 1020 130 S 1200 60, 1280 70"/>
+    <path d="M640 300 C 770 150, 900 190, 1000 110 S 1190 35, 1280 45"/>
+    <path d="M600 300 C 740 130, 880 170, 980 90 S 1180 10, 1280 20"/>
+  </g>
+  <circle cx="1130" cy="92" r="34" fill="none" stroke="#2EA043" stroke-width="3"/>
+  <circle cx="1130" cy="92" r="6" fill="#8957E5"/>
+  <text x="80" y="92" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="5" fill="#2EA043">METEOROLOGICAL ENGINEER</text>
+  <text x="76" y="168" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="66" font-weight="700" fill="#FFFFFF">Melih Özkalp</text>
+  <rect x="80" y="192" width="64" height="4" fill="#8957E5"/>
+  <text x="80" y="240" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" fill="#C9D1D9">Weather modelling · Climate data analysis · Climate risk</text>
+</svg>
